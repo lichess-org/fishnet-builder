@@ -1,0 +1,193 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overview &mdash; Intel® SDE  documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=895cae6e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Licensing" href="license.html" />
+    <link rel="prev" title="Intel® Software Development Emulator (Intel® SDE)" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Intel® SDE
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Intel® SDE User's Manual:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">Licensing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installing Intel® SDE</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting Started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="emulation.html">Controlling the Emulation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tools.html">Analysis Tools</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tracing.html">Record and Replay</a></li>
+<li class="toctree-l1"><a class="reference internal" href="app_debug.html">Application Debugging</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Intel® SDE</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Overview</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/overview.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="overview">
+<h1>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h1>
+<p>Intel® SDE is an application-level (ring-3 only) software emulator that helps developers run, test,
+and analyze software using Intel® instruction-set features. It runs existing binaries without
+source changes.</p>
+<p>The current version is 10.17.0 and was released on Dec 02, 2026. It corresponds to the
+<a class="reference external" href="https://www.intel.com/content/www/us/en/content-details/859029/intel-architecture-instruction-set-extensions-programming-reference.html">latest Intel® Architecture Instruction Set Extensions Programming Reference</a>
+and the <a class="reference external" href="https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html#inpage-nav-4">related Intel® Architecture specifications</a>.
+See the Intel® SDE <a class="reference external" href="https://www.intel.com/content/www/us/en/developer/articles/release-notes/intel-software-development-emulator-release-notes.html">release notes</a>
+for changes and feature updates in each release.</p>
+<p>Intel® SDE helps developers become familiar with upcoming instruction-set extensions and prepare
+software before supporting hardware is widely available. It also emulates existing processor
+features and validates that applications use only instructions available on a selected model.</p>
+<p>Supported instruction-set features include:</p>
+<ul class="simple">
+<li><p>Intel® Advanced Performance Extensions (Intel® APX).</p></li>
+<li><p>Intel® Advanced Vector Extensions 10 (Intel® AVX10).</p></li>
+<li><p>Intel® Advanced Matrix Extensions (Intel® AMX).</p></li>
+<li><p>Intel® Advanced Vector Extensions 512 (Intel® AVX-512).</p></li>
+<li><p>Intel® Vector instructions for deep learning.</p></li>
+<li><p>Intel® Advanced Vector Extensions (Intel® AVX and Intel® AVX2).</p></li>
+<li><p>Restricted Transactional Memory (RTM), BMI1, and BMI2 instructions.</p></li>
+</ul>
+<section id="instruction-level-emulation">
+<h2>Instruction-Level Emulation<a class="headerlink" href="#instruction-level-emulation" title="Link to this heading"></a></h2>
+<p>Intel® SDE is built on the Intel® Pin dynamic binary instrumentation system and the Intel® XED
+encoder-decoder library. Intel® Pin controls application execution and constructs translated
+traces from the application’s binary instructions. During instrumentation, Intel® Pin asks
+Intel® SDE whether each instruction requires emulation. When emulation is required, Intel® Pin
+skips the original instruction and invokes the appropriate Intel® SDE emulation routine to
+produce its architectural effects. Instructions that do not require emulation are
+executed natively.</p>
+<p>A selected processor model determines which instructions are legal and which features
+are visible to the application. Intel® SDE intercepts the CPUID instruction and reports
+feature information consistent with the selected model.  This allows the application’s
+feature-detection and dispatch code to behave as it would on the modeled processor and
+helps verify compatibility with future and older CPU models. See <a class="reference internal" href="emulation.html"><span class="doc">Controlling the Emulation</span></a> for
+controls and <a class="reference internal" href="getting_started.html"><span class="doc">Getting Started</span></a> for basic usage.</p>
+</section>
+<section id="analysis-tools">
+<h2>Analysis Tools<a class="headerlink" href="#analysis-tools" title="Link to this heading"></a></h2>
+<p>The binary instrumentation framework also supports tools for correctness checking,
+debugging, and profiling. <a class="reference internal" href="mix.html"><span class="doc">The Histogram Analysis Tool - Mix</span></a> reports instruction, instruction-form,
+instruction-length, category, and ISA-extension histograms, as well as frequently
+executed basic blocks. Other tools provide instruction counts, memory-footprint
+analysis, pointer and alignment checks, transition checks, and instruction traces.</p>
+<p>The ASCII debug-trace tool reports executed instructions, register changes, and memory reads and
+writes. These reports help explain dynamic program behavior and locate incorrect results. See
+<a class="reference internal" href="tools.html"><span class="doc">Analysis Tools</span></a> for the available analysis tools and their options.</p>
+</section>
+<section id="transparent-application-debugging">
+<h2>Transparent Application Debugging<a class="headerlink" href="#transparent-application-debugging" title="Link to this heading"></a></h2>
+<p>Intel® SDE supports transparent application debugging, allowing an emulated application to
+be examined with a system debugger much like a native application. Developers can use
+GDB on Linux or Visual Studio on Windows to set breakpoints, step through application
+code, and inspect application state. Intel® SDE can also stop at selected emulation or
+analysis events so the condition can be investigated in the debugger. See
+<a class="reference internal" href="app_debug.html"><span class="doc">Application Debugging</span></a> for setup and usage.</p>
+</section>
+<section id="tracing-and-replay">
+<h2>Tracing and Replay<a class="headerlink" href="#tracing-and-replay" title="Link to this heading"></a></h2>
+<p>Intel® SDE includes PinPlay-based program record and replay. Recording captures a user-level
+execution in a collection of files called <em>pinball</em>. Replay reproduces the recorded
+execution deterministically, including the relative ordering of threads. Analysis tools
+can be applied during replay, allowing developers to repeat debugging, profiling, and
+validation on the same execution without normal run-to-run variation. See
+<a class="reference internal" href="tracing.html"><span class="doc">Record and Replay</span></a> for logging and replay usage.</p>
+</section>
+<section id="additional-capabilities">
+<h2>Additional Capabilities<a class="headerlink" href="#additional-capabilities" title="Link to this heading"></a></h2>
+<p>The Intel® SDE kit includes the Intel® XED command-line disassembler for PECOFF and ELF binaries.
+It also provides services for writing binary instrumentation Pin tools that use Intel® SDE emulation
+and analysis.</p>
+<p>Intel® SDE is normally invoked as follows:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>%<span class="w"> </span>&lt;path-to-kit&gt;/sde<span class="w"> </span><span class="o">[</span>sde<span class="w"> </span>options<span class="o">]</span><span class="w"> </span>--<span class="w"> </span>&lt;application&gt;<span class="w"> </span><span class="o">[</span>application<span class="w"> </span>options<span class="o">]</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Intel® Software Development Emulator (Intel® SDE)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="license.html" class="btn btn-neutral float-right" title="Licensing" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Intel® SDE.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
