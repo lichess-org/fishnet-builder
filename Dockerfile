@@ -5,7 +5,7 @@ COPY glibc-2.35-r1.apk /opt/glibc.apk
 COPY glibc-bin-2.35-r1.apk /opt/glibc-bin.apk
 COPY sde-external-9.58.0-2025-06-16-lin /opt/sde-external
 COPY config-amd64.toml /usr/local/cargo/config.toml
-RUN apk --no-cache add git make curl clang compiler-rt llvm rustup sccache && (apk add --no-cache /opt/glibc.apk /opt/glibc-bin.apk || echo Partial install intended) && rm /opt/glibc.apk /opt/glibc-bin.apk
+RUN apk --no-cache add git make curl gcc clang compiler-rt llvm rustup sccache && (apk add --no-cache /opt/glibc.apk /opt/glibc-bin.apk || echo Partial install intended) && rm /opt/glibc.apk /opt/glibc-bin.apk
 ENV CARGO_HOME=/usr/local/cargo \
     PATH=/usr/local/cargo/bin:$PATH
 RUN rustup-init -y --no-modify-path --profile minimal --default-toolchain 1.101 --target x86_64-unknown-linux-musl
@@ -24,7 +24,7 @@ RUN make ARCH=x86-64-avx512icl COMP=$COMP RUN_PREFIX="$SDE_PATH --" profile-buil
 FROM --platform=linux/arm64 docker.io/alpine:3.25.1 AS fishnet-builder-arm64
 WORKDIR /fishnet
 COPY config-arm64.toml /usr/local/cargo/config.toml
-RUN apk --no-cache add git make curl clang compiler-rt llvm rustup sccache
+RUN apk --no-cache add git make curl gcc clang compiler-rt llvm rustup sccache
 ENV CARGO_HOME=/usr/local/cargo \
     PATH=/usr/local/cargo/bin:$PATH
 RUN rustup-init -y --no-modify-path --profile minimal --default-toolchain 1.101 --target aarch64-unknown-linux-musl
